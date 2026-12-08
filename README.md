@@ -2,7 +2,7 @@
 
 `Estudante de Engenharia de Software`
 
-Olá, eu sou Carlos Emanoel, tenho 25 anos e sou estudante de Engenharia de Software no primeiro semestre da Faculdade Católica de Joinville, Santa Catarina. Sou entusiasta de tecnologia e estou me aprimorando em programação, algoritmos e desenvolvimento de projetos.
+Olá, eu sou Carlos Emanoel, tenho 26 anos e sou estudante de Engenharia de Software no primeiro semestre da Faculdade Católica de Joinville, Santa Catarina. Sou entusiasta de tecnologia e estou me aprimorando em programação, algoritmos e desenvolvimento de projetos.
 
 Se quiser bater um papo ou trocar ideias, me chama no meu [LinkedIn](https://www.linkedin.com/in/thecarlosbraga) 💬.
 Também criei um servidor no Discord para a turma, onde quem quiser pode participar e interagir.
@@ -16,7 +16,4 @@ Também criei um servidor no Discord para a turma, onde quem quiser pode partici
 
 ## 👾 Linguagens e Tecnologias
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" />
+<p align="left"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" /></p>
