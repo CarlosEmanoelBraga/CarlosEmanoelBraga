@@ -8,7 +8,6 @@ Se quiser bater um papo ou trocar ideias, me chama no meu [LinkedIn](https://www
 Também criei um servidor no Discord para a turma, onde quem quiser pode participar e interagir.
 
 ![Estrelas](https://img.shields.io/github/stars/CarlosEmanoelBraga?style=for-the-badge&label=ESTRELAS&color=2e7d32)
-![Email](https://img.shields.io/badge/EMAIL-CARLOS-d9534f?style=for-the-badge)
 [![Discord](https://img.shields.io/badge/DISCORD-CAT%C3%93LICA%20ENGENHARIA%20DE%20SOFTWARE-7289da?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wpBrJdTuW)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CARLOS%20BRAGA-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thecarlosbraga)
 
